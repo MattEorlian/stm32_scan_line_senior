@@ -1,0 +1,165 @@
+version: "4.1"
+name: stm32_scan_line
+type: ARM
+deviceName: STM32F103C8
+packDir: .pack/Keil/STM32F1xx_DFP.2.3.0
+srcDirs: []
+virtualFolder:
+  name: <virtual_root>
+  files: []
+  folders:
+    - name: Application
+      files: []
+      folders:
+        - name: MDK-ARM
+          files:
+            - path: ../startup_stm32f103xb.s
+          folders: []
+        - name: User
+          files: []
+          folders:
+            - name: Core
+              files:
+                - path: ../../Core/Src/main.c
+                - path: ../../Core/Src/stm32f1xx_it.c
+                - path: ../../Core/Src/stm32f1xx_hal_msp.c
+                - path: ../../Core/Src/key.c
+                - path: ../../Core/Src/led.c
+                - path: ../../Core/Src/msg.c
+                - path: ../../Core/Src/str_format.c
+                - path: ../../Core/Src/system_stm32f1xx.c
+                - path: ../../Core/Src/pid.c
+                - path: ../../Core/Src/tb6612.c
+                - path: ../../Core/Src/hc_sr04.c
+                - path: ../../Core/Src/pw_measurer.c
+                - path: ../../Core/Src/i2c_soft.c
+                - path: ../../Core/Src/oled.c
+                - path: ../../Core/Src/oled_font.c
+                - path: ../../Core/Src/tcs3472.c
+                - path: ../../Core/Src/car_control.c
+                - path: ../../Core/Src/speed_measurer.c
+                - path: ../../Core/Src/yaw.c
+              folders: []
+    - name: Drivers
+      files:
+        - path: ../../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_i2c.c
+      folders:
+        - name: STM32F1xx_HAL_Driver
+          files:
+            - path: ../../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio_ex.c
+            - path: ../../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim.c
+            - path: ../../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_tim_ex.c
+            - path: ../../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c
+            - path: ../../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.c
+            - path: ../../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc_ex.c
+            - path: ../../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.c
+            - path: ../../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_dma.c
+            - path: ../../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.c
+            - path: ../../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_pwr.c
+            - path: ../../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash.c
+            - path: ../../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_flash_ex.c
+            - path: ../../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_exti.c
+            - path: ../../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_usart.c
+            - path: ../../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_uart.c
+            - path: ../../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_ll_rcc.c
+            - path: ../../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc.c
+            - path: ../../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_adc_ex.c
+          folders: []
+        - name: CMSIS
+          files:
+            - path: ../../Core/Src/system_stm32f1xx.c
+          folders: []
+        - name: MPU6050
+          files:
+            - path: ../../Drivers/MPU6050_DMP_Driver/inv_mpu.c
+            - path: ../../Drivers/MPU6050_DMP_Driver/inv_mpu_dmp_motion_driver.c
+            - path: ../../Drivers/MPU6050_DMP_Driver/mpu6050.c
+            - path: ../../Drivers/MPU6050_DMP_Driver/mpu6050_dmp.c
+          folders: []
+dependenceList: []
+outDir: build
+miscInfo:
+  uid: 5b245aa4de873236e91b751461e5af51
+targets:
+  stm32_scan_line:
+    cppPreprocessAttrs:
+      defineList:
+        - USE_HAL_DRIVER
+        - STM32F103xB
+        - STM32F10X_MD
+      incList:
+        - .
+        - ../../Core/Inc
+        - ../../Drivers/STM32F1xx_HAL_Driver/Inc
+        - ../../Drivers/STM32F1xx_HAL_Driver/Inc/Legacy
+        - ../../Drivers/CMSIS/Device/ST/STM32F1xx/Include
+        - ../../Drivers/CMSIS/Include
+        - .cmsis/include
+        - ../RTE/_stm32_scan_line
+        - ../../Drivers/MPU6050_DMP_Driver
+      libList: []
+    excludeList:
+      - <virtual_root>/Drivers/STM32F1xx_HAL_Driver/stm32f1xx_ll_rcc.c
+      - <virtual_root>/Drivers/STM32F1xx_HAL_Driver/stm32f1xx_ll_usart.c
+    settings:
+      debugger: cortex-debug
+    toolchain: AC5
+    toolchainConfigMap:
+      AC5:
+        archExtensions: ""
+        cpuType: Cortex-M3
+        floatingPointHardware: none
+        options:
+          version: 4
+          afterBuildTasks: []
+          asm-compiler: {}
+          beforeBuildTasks: []
+          c/cpp-compiler:
+            CXX_FLAGS: --diag_suppress=1 --diag_suppress=1295
+            C_FLAGS: --diag_suppress=1 --diag_suppress=1295
+            c99-mode: true
+            one-elf-section-per-function: true
+            optimization: level-3
+            warnings: all-warnings
+          global:
+            output-debug-info: enable
+            use-microLIB: true
+          linker:
+            $outputTaskExcludes:
+              - .bin
+            output-format: elf
+        scatterFilePath: ""
+        storageLayout:
+          RAM:
+            - id: 1
+              isChecked: true
+              mem:
+                size: "0x00005000"
+                startAddr: "0x20000000"
+              noInit: false
+              tag: IRAM
+          ROM:
+            - id: 1
+              isChecked: true
+              isStartup: true
+              mem:
+                size: "0x00010000"
+                startAddr: "0x08000000"
+              tag: IROM
+        useCustomScatterFile: false
+    uploadConfigMap:
+      JLink:
+        baseAddr: ""
+        bin: ""
+        cpuInfo:
+          cpuName: "null"
+          vendor: "null"
+        otherCmds: ""
+        proType: 1
+        speed: 8000
+      OpenOCD:
+        baseAddr: "0x08000000"
+        bin: ""
+        interface: cmsis-dap
+        target: stm32f1x
+    uploader: OpenOCD

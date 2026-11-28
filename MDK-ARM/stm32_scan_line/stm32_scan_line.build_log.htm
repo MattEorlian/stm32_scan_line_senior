@@ -1,0 +1,220 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: ¶ÃVision V5.38.0.0
+Copyright (C) 2022 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: ∫‡–Ò ¡÷, ±±æ©∫Ωø’∫ΩÃÏ¥Û—ß, LIC=PE7DL-06QWX-WFJI7-E9IA7-I1FVG-LUP7C
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.38.0.0
+Toolchain Path:  D:\Program\Keil_v5\ARM\ARMCC\Bin
+C Compiler:      Armcc.exe V5.06 update 7 (build 960)
+Assembler:       Armasm.exe V5.06 update 7 (build 960)
+Linker/Locator:  ArmLink.exe V5.06 update 7 (build 960)
+Library Manager: ArmAr.exe V5.06 update 7 (build 960)
+Hex Converter:   FromElf.exe V5.06 update 7 (build 960)
+CPU DLL:         SARMCM3.DLL V5.38.0.0
+Dialog DLL:      DCM.DLL V1.17.5.0
+Target DLL:      CMSIS_AGDI.dll V1.33.15.0
+Dialog DLL:      TCM.DLL V1.56.4.0
+ 
+<h2>Project:</h2>
+D:\Dev\Eide_Dev\stm32_scan_line_senior\MDK-ARM\stm32_scan_line.uvprojx
+Project File Date:  11/13/2026
+
+<h2>Output:</h2>
+*** Using Compiler 'V5.06 update 7 (build 960)', folder: 'D:\Program\Keil_v5\ARM\ARMCC\Bin'
+Rebuild target 'stm32_scan_line'
+Note: source file '../Core/Src/system_stm32f1xx.c' - object file renamed from 'stm32_scan_line\system_stm32f1xx.o' to 'stm32_scan_line\system_stm32f1xx_1.o'.
+compiling oled_font.c...
+..\Core\Src\oled_font.c(99): warning:  #1-D: last line of file ends without a newline
+  const unsigned char OLED_F16x16[] = { 0 };     /* Ê±âÂ≠ó 16x16 Â≠óÊ®°ÔºåÊØèÊ±âÂ≠ó 32 Â≠óËäÇ */
+..\Core\Src\oled_font.c: 1 warning, 0 errors
+assembling startup_stm32f103xb.s...
+compiling pid.c...
+../Core/Inc/pid.h(64): warning:  #1-D: last line of file ends without a newline
+  int PID_IsOn(PIDHandler* obj);
+..\Core\Src\pid.c(261): warning:  #1-D: last line of file ends without a newline
+  }
+..\Core\Src\pid.c: 2 warnings, 0 errors
+compiling str_format.c...
+../Core/Inc/str_format.h(22): warning:  #1-D: last line of file ends without a newline
+  char* fcats_trim(char* str,float f,unsigned int precision);
+..\Core\Src\str_format.c: 1 warning, 0 errors
+compiling pw_measurer.c...
+compiling key.c...
+compiling tb6612.c...
+compiling stm32f1xx_it.c...
+compiling hc_sr04.c...
+..\Core\Src\hc_sr04.c(64): warning:  #1-D: last line of file ends without a newline
+  }
+..\Core\Src\hc_sr04.c: 1 warning, 0 errors
+compiling msg.c...
+compiling led.c...
+compiling i2c_soft.c...
+../Core/Inc/i2c_soft.h(31): warning:  #1-D: last line of file ends without a newline
+  int I2CSoft_Transmit(I2CSoftSetting* obj,const uint8_t* data,int size_of_data);
+..\Core\Src\i2c_soft.c: 1 warning, 0 errors
+compiling speed_measurer.c...
+../Core/Inc/speed_measurer.h(33): warning:  #1-D: last line of file ends without a newline
+  uint32_t SpeedMeasurer_GetCCRAverage(SpeedMeasurer* obj);
+..\Core\Src\speed_measurer.c(139): warning:  #1-D: last line of file ends without a newline
+  }
+..\Core\Src\speed_measurer.c: 2 warnings, 0 errors
+compiling car_control.c...
+../Core/Inc/pid.h(64): warning:  #1-D: last line of file ends without a newline
+  int PID_IsOn(PIDHandler* obj);
+../Core/Inc/car_control.h(145): warning:  #1295-D: Deprecated declaration Car_EndLedBlink - give arg types
+  void Car_EndLedBlink();
+../Core/Inc/car_control.h(150): warning:  #1-D: last line of file ends without a newline
+  void Car_OledUpdate_Std(void);
+../Core/Inc/str_format.h(22): warning:  #1-D: last line of file ends without a newline
+  char* fcats_trim(char* str,float f,unsigned int precision);
+../Core/Inc/speed_measurer.h(33): warning:  #1-D: last line of file ends without a newline
+  uint32_t SpeedMeasurer_GetCCRAverage(SpeedMeasurer* obj);
+..\Drivers\MPU6050_DMP_Driver\mpu6050.h(72): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Drivers\MPU6050_DMP_Driver\mpu6050_dmp.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+../Core/Inc/i2c_soft.h(31): warning:  #1-D: last line of file ends without a newline
+  int I2CSoft_Transmit(I2CSoftSetting* obj,const uint8_t* data,int size_of_data);
+../Core/Inc/oled.h(47): warning:  #1-D: last line of file ends without a newline
+  int OLED_Font_Init(OLED_FontSetting* dst,const uint8_t* Table,int N_char,int Page_per_char,int Col_per_char,char First);
+../Core/Inc/user_defines.h(26): warning:  #1-D: last line of file ends without a newline
+  #define TEST_MODE 1
+..\Core\Src\car_control.c(1188): warning:  #1-D: last line of file ends without a newline
+  }
+..\Core\Src\car_control.c(990): warning:  #177-D: function "Car_BatVoltage"  was declared but never referenced
+  static inline float Car_BatVoltage(void)
+..\Core\Src\car_control.c: 12 warnings, 0 errors
+compiling stm32f1xx_hal_msp.c...
+compiling main.c...
+../Core/Inc/str_format.h(22): warning:  #1-D: last line of file ends without a newline
+  char* fcats_trim(char* str,float f,unsigned int precision);
+../Core/Inc/speed_measurer.h(33): warning:  #1-D: last line of file ends without a newline
+  uint32_t SpeedMeasurer_GetCCRAverage(SpeedMeasurer* obj);
+../Core/Inc/pid.h(64): warning:  #1-D: last line of file ends without a newline
+  int PID_IsOn(PIDHandler* obj);
+..\Drivers\MPU6050_DMP_Driver\mpu6050.h(72): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Drivers\MPU6050_DMP_Driver\mpu6050_dmp.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+../Core/Inc/i2c_soft.h(31): warning:  #1-D: last line of file ends without a newline
+  int I2CSoft_Transmit(I2CSoftSetting* obj,const uint8_t* data,int size_of_data);
+../Core/Inc/oled.h(47): warning:  #1-D: last line of file ends without a newline
+  int OLED_Font_Init(OLED_FontSetting* dst,const uint8_t* Table,int N_char,int Page_per_char,int Col_per_char,char First);
+../Core/Inc/car_control.h(145): warning:  #1295-D: Deprecated declaration Car_EndLedBlink - give arg types
+  void Car_EndLedBlink();
+../Core/Inc/car_control.h(150): warning:  #1-D: last line of file ends without a newline
+  void Car_OledUpdate_Std(void);
+../Core/Inc/user_defines.h(26): warning:  #1-D: last line of file ends without a newline
+  #define TEST_MODE 1
+../Core/Src/main.c(363): warning:  #940-D: missing return statement at end of non-void function "LoopStageCats" 
+  }
+../Core/Src/main.c(235): warning:  #177-D: function "UToVoltage"  was declared but never referenced
+  static inline float UToVoltage(uint16_t ui)
+../Core/Src/main.c(240): warning:  #177-D: function "Inf_Angle"  was declared but never referenced
+  static inline float Inf_Angle(float a,float b)
+../Core/Src/main.c(246): warning:  #177-D: function "Angle_Add"  was declared but never referenced
+  static inline float Angle_Add(float a,float d)
+../Core/Src/main.c(254): warning:  #177-D: function "VAngle_Add"  was declared but never referenced
+  static inline float VAngle_Add(float a,float d)
+../Core/Src/main.c(141): warning:  #177-D: function "YawToVirtual"  was declared but never referenced
+  static inline float YawToVirtual(float yaw);
+../Core/Src/main.c(262): warning:  #177-D: function "ADCStateCats"  was declared but never referenced
+  static char* ADCStateCats(char* dst,ADCState stat)
+../Core/Src/main.c(290): warning:  #177-D: function "RGBCCats"  was declared but never referenced
+  static char* RGBCCats(char* dst,const COLOR_RGBC* obj)
+../Core/Src/main.c(303): warning:  #177-D: function "MPUDataCats"  was declared but never referenced
+  static char* MPUDataCats(char* dst,float y,float r,float p)
+../Core/Src/main.c(313): warning:  #177-D: function "ColorTypeCats"  was declared but never referenced
+  static char* ColorTypeCats(char* dst,ColorType color_type)
+../Core/Src/main.c(337): warning:  #177-D: function "LoopStageCats"  was declared but never referenced
+  static char* LoopStageCats(char* dst,LoopStage loop_stage)
+../Core/Src/main.c(149): warning:  #177-D: function "LoopStage_NextStage"  was declared but never referenced
+  static inline LoopStage LoopStage_NextStage(LoopStage loop_stage)
+../Core/Src/main.c: 22 warnings, 0 errors
+compiling tcs3472.c...
+compiling yaw.c...
+../Core/Inc/yaw.h(26): warning:  #1-D: last line of file ends without a newline
+  }DriftHandler;
+..\Core\Src\yaw.c: 1 warning, 0 errors
+compiling oled.c...
+../Core/Inc/i2c_soft.h(31): warning:  #1-D: last line of file ends without a newline
+  int I2CSoft_Transmit(I2CSoftSetting* obj,const uint8_t* data,int size_of_data);
+../Core/Inc/oled.h(47): warning:  #1-D: last line of file ends without a newline
+  int OLED_Font_Init(OLED_FontSetting* dst,const uint8_t* Table,int N_char,int Page_per_char,int Col_per_char,char First);
+..\Core\Src\oled.c(484): warning:  #1-D: last line of file ends without a newline
+  }
+..\Core\Src\oled.c: 3 warnings, 0 errors
+compiling stm32f1xx_hal_gpio_ex.c...
+compiling stm32f1xx_hal_adc.c...
+compiling stm32f1xx_hal.c...
+compiling stm32f1xx_hal_cortex.c...
+compiling stm32f1xx_hal_adc_ex.c...
+compiling stm32f1xx_hal_flash.c...
+compiling stm32f1xx_hal_pwr.c...
+compiling stm32f1xx_hal_gpio.c...
+compiling stm32f1xx_hal_rcc_ex.c...
+compiling stm32f1xx_hal_dma.c...
+compiling stm32f1xx_hal_exti.c...
+compiling stm32f1xx_hal_rcc.c...
+compiling stm32f1xx_hal_flash_ex.c...
+compiling stm32f1xx_hal_i2c.c...
+compiling stm32f1xx_hal_tim.c...
+compiling system_stm32f1xx.c...
+compiling mpu6050_dmp.c...
+..\Drivers\MPU6050_DMP_Driver\mpu6050.h(72): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Drivers\MPU6050_DMP_Driver\mpu6050_dmp.h(26): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Drivers\MPU6050_DMP_Driver\mpu6050_dmp.c(198): warning:  #1-D: last line of file ends without a newline
+  }
+..\Drivers\MPU6050_DMP_Driver\mpu6050_dmp.c: 3 warnings, 0 errors
+compiling stm32f1xx_hal_tim_ex.c...
+compiling mpu6050.c...
+..\Drivers\MPU6050_DMP_Driver\mpu6050.h(72): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Drivers\MPU6050_DMP_Driver\mpu6050.c: 1 warning, 0 errors
+compiling stm32f1xx_hal_uart.c...
+compiling inv_mpu.c...
+..\Drivers\MPU6050_DMP_Driver\mpu6050.h(72): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Drivers\MPU6050_DMP_Driver\inv_mpu.c: 1 warning, 0 errors
+compiling inv_mpu_dmp_motion_driver.c...
+..\Drivers\MPU6050_DMP_Driver\mpu6050.h(72): warning:  #1-D: last line of file ends without a newline
+  #endif
+..\Drivers\MPU6050_DMP_Driver\inv_mpu_dmp_motion_driver.c: 1 warning, 0 errors
+linking...
+Program Size: Code=38246 RO-data=5290 RW-data=164 ZI-data=3252  
+FromELF: creating hex file...
+"stm32_scan_line\stm32_scan_line.axf" - 0 Error(s), 52 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.9.0.pack
+                ARM.CMSIS.5.9.0
+                CMSIS (Common Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.6.0
+
+Package Vendor: Keil
+                https://www.keil.com/pack/Keil.STM32F1xx_DFP.2.4.1.pack
+                Keil.STM32F1xx_DFP.2.4.1
+                STMicroelectronics STM32F1 Series Device Support, Drivers and Examples
+
+<h2>Collection of Component include folders:</h2>
+  ./RTE/_stm32_scan_line
+  D:/ProgramData/Keil_v5_pack/ARM/CMSIS/5.9.0/CMSIS/Core/Include
+  D:/ProgramData/Keil_v5_pack/Keil/STM32F1xx_DFP/2.4.1/Device/Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.6.0
+      Include file:  CMSIS/Core/Include/tz_context.h
+Build Time Elapsed:  00:00:11
+</pre>
+</body>
+</html>

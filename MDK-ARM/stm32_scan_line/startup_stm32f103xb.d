@@ -1,0 +1,1 @@
+stm32_scan_line\startup_stm32f103xb.o: startup_stm32f103xb.s
